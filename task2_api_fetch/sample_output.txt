@@ -1,0 +1,35 @@
+
+=== Run: 2026-12-31 17:19:05 ===
+========================================
+Current Weather (Open-Meteo)
+========================================
+
+Enter city name: 
+--- Weather for Lagos, Nigeria ---
+Coordinates      : 6.45407, 3.39467
+Temperature      : 29.2 °C
+Wind speed       : 14.3 km/h
+Wind direction   : 221°
+Observed at      : 2026-12-31T16:15
+
+Press Enter to search another city, or type 'exit' to quit: 
+Enter city name: 
+--- Weather for London, United Kingdom ---
+Coordinates      : 51.50853, -0.12574
+Temperature      : 6.6 °C
+Wind speed       : 19.4 km/h
+Wind direction   : 271°
+Observed at      : 2026-12-31T16:15
+
+Press Enter to search another city, or type 'exit' to quit: 
+Enter city name: City name cannot be empty.
+
+Enter city name: 
+--- Weather for Éxito, Peru ---
+Coordinates      : -9.43333, -76.0
+Temperature      : 24.6 °C
+Wind speed       : 4.9 km/h
+Wind direction   : 10°
+Observed at      : 2026-12-31T16:15
+
+Press Enter to search another city, or type 'exit' to quit: Goodbye!
