@@ -15,3 +15,15 @@ def get_coordinates(city):
     response = requests.get(GEOCODE_URL, params=params, timeout=TIMEOUT)
     response.raise_for_status()
     data = response.json()
+
+    results = data.get("results")
+    if not results:
+        raise ValueError(f"No city found matching '{city}'.")
+
+    place = results[0]
+    return (
+        place["name"],
+        place.get("country", "Unknown"),
+        place["latitude"],
+        place["longitude"],
+    )
