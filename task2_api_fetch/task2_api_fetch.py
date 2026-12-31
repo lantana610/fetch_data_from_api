@@ -38,4 +38,7 @@ def get_weather(latitude, longitude):
     response = requests.get(FORECAST_URL, params=params, timeout=TIMEOUT)
     response.raise_for_status()
     data = response.json()
-    
+    current = data.get("current_weather")
+    if not current:
+        raise ValueError("Weather data not available for these coordinates.")
+    return current
