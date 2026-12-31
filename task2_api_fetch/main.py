@@ -15,3 +15,15 @@ class Tee:
     def flush(self):
         for s in self.streams:
             s.flush()
+
+def main():
+    log_file = open("sample_output.txt", "a")
+    original_stdout = sys.stdout
+    sys.stdout = Tee(sys.stdout, log_file)
+
+    try:
+        print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
+        print("=" * 40)
+        print("Current Weather (Open-Meteo)")
+        print("=" * 40)
+        
