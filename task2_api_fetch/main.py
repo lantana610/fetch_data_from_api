@@ -26,4 +26,13 @@ def main():
         print("=" * 40)
         print("Current Weather (Open-Meteo)")
         print("=" * 40)
-        
+
+        while True:
+            city = input("\nEnter city name: ").strip()
+            if not city:
+                print("City name cannot be empty.")
+                continue
+
+            try:
+                name, country, lat, lon = get_coordinates(city)
+                weather = get_weather(lat, lon)
