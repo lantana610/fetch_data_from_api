@@ -13,6 +13,7 @@ Open-Meteo (https://open-meteo.com) — free, no API key required.
 
 ## How to run
     pip install requests
+    cd task2_api_fetch
     python3 main.py
 
 ## Features
@@ -21,3 +22,11 @@ Open-Meteo (https://open-meteo.com) — free, no API key required.
 - Displays temperature, wind speed, wind direction, timestamp
 - Handles unknown cities, empty input, and network errors
 - Logs every session to sample_output.txt
+## Sample output
+    --- Weather for Lagos, Nigeria ---
+    Coordinates      : 6.4541, 3.3947
+    Temperature      : 28.4 °C
+    Wind speed       : 12.6 km/h
+    Wind direction   : 210°
+    Observed at      : 2026-12-30T12:15
+    
