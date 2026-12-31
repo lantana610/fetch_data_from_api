@@ -29,4 +29,9 @@ Open-Meteo (https://open-meteo.com) — free, no API key required.
     Wind speed       : 12.6 km/h
     Wind direction   : 210°
     Observed at      : 2026-12-30T12:15
-    
+
+## Test cases
+- Valid city (Lagos, London) → weather shown
+- Unknown city (Atlantis) → "No city found" error
+- Empty input → "City name cannot be empty"
+- Network failure → "Network/API error" message
