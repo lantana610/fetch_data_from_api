@@ -27,3 +27,15 @@ def get_coordinates(city):
         place["latitude"],
         place["longitude"],
     )
+
+def get_weather(latitude, longitude):
+    """Return the 'current_weather' dict for the given coordinates."""
+    params = {
+        "latitude": latitude,
+        "longitude": longitude,
+        "current_weather": "true",
+    }
+    response = requests.get(FORECAST_URL, params=params, timeout=TIMEOUT)
+    response.raise_for_status()
+    data = response.json()
+    
