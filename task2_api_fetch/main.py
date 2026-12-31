@@ -36,3 +36,18 @@ def main():
             try:
                 name, country, lat, lon = get_coordinates(city)
                 weather = get_weather(lat, lon)
+
+                print(f"\n--- Weather for {name}, {country} ---")
+                print(f"Coordinates      : {lat}, {lon}")
+                print(f"Temperature      : {weather['temperature']} °C")
+                print(f"Wind speed       : {weather['windspeed']} km/h")
+                print(f"Wind direction   : {weather['winddirection']}°")
+                print(f"Observed at      : {weather['time']}")
+
+            except ValueError as error:
+                print(f"Could not fetch weather: {error}")
+            except requests.RequestException as error:
+                print(f"Network/API error: {error}")
+
+            choice = input(
+                "\nPress Enter to search another city, or type 'exit' to quit: "
